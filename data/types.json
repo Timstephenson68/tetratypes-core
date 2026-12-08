@@ -1,0 +1,1330 @@
+{
+  "ILE": {
+    "code": "ILE",
+    "name": "Intuitive-Logical Extravert",
+    "classicalPseudonym": "Don Quixote",
+    "quadra": "Alpha",
+    "club": "Researchers",
+    "temperament": "Flexible-manoeuvring",
+    "dichotomies": {
+      "extravert-introvert": "Extravert",
+      "intuitive-sensing": "Intuitive",
+      "logical-ethical": "Logical",
+      "irrational-rational": "Irrational",
+      "carefree-farsighted": "Carefree",
+      "yielding-obstinate": "Yielding",
+      "static-dynamic": "Static",
+      "democratic-aristocratic": "Democratic",
+      "tactical-strategic": "Tactical",
+      "constructivist-emotivist": "Constructivist",
+      "positivist-negativist": "Positivist",
+      "judicious-decisive": "Judicious",
+      "subjectivist-objectivist": "Subjectivist",
+      "process-result": "Process",
+      "asking-declaring": "Asking"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Ne"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Ti"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Se"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Fi"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Si"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Fe"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Ni"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Te"
+      }
+    ]
+  },
+  "SEI": {
+    "code": "SEI",
+    "name": "Sensory-Ethical Introvert",
+    "classicalPseudonym": "Dumas",
+    "quadra": "Alpha",
+    "club": "Socials",
+    "temperament": "Receptive-adaptive",
+    "dichotomies": {
+      "extravert-introvert": "Introvert",
+      "intuitive-sensing": "Sensing",
+      "logical-ethical": "Ethical",
+      "irrational-rational": "Irrational",
+      "carefree-farsighted": "Carefree",
+      "yielding-obstinate": "Yielding",
+      "static-dynamic": "Dynamic",
+      "democratic-aristocratic": "Democratic",
+      "tactical-strategic": "Strategic",
+      "constructivist-emotivist": "Emotivist",
+      "positivist-negativist": "Negativist",
+      "judicious-decisive": "Judicious",
+      "subjectivist-objectivist": "Subjectivist",
+      "process-result": "Process",
+      "asking-declaring": "Declaring"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Si"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Fe"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Ni"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Te"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Ne"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Ti"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Se"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Fi"
+      }
+    ]
+  },
+  "ESE": {
+    "code": "ESE",
+    "name": "Ethical-Sensory Extravert",
+    "classicalPseudonym": "Hugo",
+    "quadra": "Alpha",
+    "club": "Socials",
+    "temperament": "Linear-assertive",
+    "dichotomies": {
+      "extravert-introvert": "Extravert",
+      "intuitive-sensing": "Sensing",
+      "logical-ethical": "Ethical",
+      "irrational-rational": "Rational",
+      "carefree-farsighted": "Farsighted",
+      "yielding-obstinate": "Obstinate",
+      "static-dynamic": "Dynamic",
+      "democratic-aristocratic": "Democratic",
+      "tactical-strategic": "Tactical",
+      "constructivist-emotivist": "Constructivist",
+      "positivist-negativist": "Positivist",
+      "judicious-decisive": "Judicious",
+      "subjectivist-objectivist": "Subjectivist",
+      "process-result": "Result",
+      "asking-declaring": "Declaring"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Fe"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Si"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Te"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Ni"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Ti"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Ne"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Fi"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Se"
+      }
+    ]
+  },
+  "LII": {
+    "code": "LII",
+    "name": "Logical-Intuitive Introvert",
+    "classicalPseudonym": "Robespierre",
+    "quadra": "Alpha",
+    "club": "Researchers",
+    "temperament": "Balanced-stable",
+    "dichotomies": {
+      "extravert-introvert": "Introvert",
+      "intuitive-sensing": "Intuitive",
+      "logical-ethical": "Logical",
+      "irrational-rational": "Rational",
+      "carefree-farsighted": "Farsighted",
+      "yielding-obstinate": "Obstinate",
+      "static-dynamic": "Static",
+      "democratic-aristocratic": "Democratic",
+      "tactical-strategic": "Strategic",
+      "constructivist-emotivist": "Emotivist",
+      "positivist-negativist": "Negativist",
+      "judicious-decisive": "Judicious",
+      "subjectivist-objectivist": "Subjectivist",
+      "process-result": "Result",
+      "asking-declaring": "Asking"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Ti"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Ne"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Fi"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Se"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Fe"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Si"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Te"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Ni"
+      }
+    ]
+  },
+  "EIE": {
+    "code": "EIE",
+    "name": "Ethical-Intuitive Extravert",
+    "classicalPseudonym": "Hamlet",
+    "quadra": "Beta",
+    "club": "Humanitarians",
+    "temperament": "Linear-assertive",
+    "dichotomies": {
+      "extravert-introvert": "Extravert",
+      "intuitive-sensing": "Intuitive",
+      "logical-ethical": "Ethical",
+      "irrational-rational": "Rational",
+      "carefree-farsighted": "Carefree",
+      "yielding-obstinate": "Obstinate",
+      "static-dynamic": "Dynamic",
+      "democratic-aristocratic": "Aristocratic",
+      "tactical-strategic": "Strategic",
+      "constructivist-emotivist": "Constructivist",
+      "positivist-negativist": "Negativist",
+      "judicious-decisive": "Decisive",
+      "subjectivist-objectivist": "Subjectivist",
+      "process-result": "Process",
+      "asking-declaring": "Asking"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Fe"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Ni"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Te"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Si"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Ti"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Se"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Fi"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Ne"
+      }
+    ]
+  },
+  "LSI": {
+    "code": "LSI",
+    "name": "Logical-Sensory Introvert",
+    "classicalPseudonym": "Maxim Gorky",
+    "quadra": "Beta",
+    "club": "Pragmatists",
+    "temperament": "Balanced-stable",
+    "dichotomies": {
+      "extravert-introvert": "Introvert",
+      "intuitive-sensing": "Sensing",
+      "logical-ethical": "Logical",
+      "irrational-rational": "Rational",
+      "carefree-farsighted": "Carefree",
+      "yielding-obstinate": "Obstinate",
+      "static-dynamic": "Static",
+      "democratic-aristocratic": "Aristocratic",
+      "tactical-strategic": "Tactical",
+      "constructivist-emotivist": "Emotivist",
+      "positivist-negativist": "Positivist",
+      "judicious-decisive": "Decisive",
+      "subjectivist-objectivist": "Subjectivist",
+      "process-result": "Process",
+      "asking-declaring": "Declaring"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Ti"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Se"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Fi"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Ne"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Fe"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Ni"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Te"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Si"
+      }
+    ]
+  },
+  "SLE": {
+    "code": "SLE",
+    "name": "Sensory-Logical Extravert",
+    "classicalPseudonym": "Zhukov",
+    "quadra": "Beta",
+    "club": "Pragmatists",
+    "temperament": "Flexible-manoeuvring",
+    "dichotomies": {
+      "extravert-introvert": "Extravert",
+      "intuitive-sensing": "Sensing",
+      "logical-ethical": "Logical",
+      "irrational-rational": "Irrational",
+      "carefree-farsighted": "Farsighted",
+      "yielding-obstinate": "Yielding",
+      "static-dynamic": "Static",
+      "democratic-aristocratic": "Aristocratic",
+      "tactical-strategic": "Strategic",
+      "constructivist-emotivist": "Constructivist",
+      "positivist-negativist": "Negativist",
+      "judicious-decisive": "Decisive",
+      "subjectivist-objectivist": "Subjectivist",
+      "process-result": "Result",
+      "asking-declaring": "Declaring"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Se"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Ti"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Ne"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Fi"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Ni"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Fe"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Si"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Te"
+      }
+    ]
+  },
+  "IEI": {
+    "code": "IEI",
+    "name": "Intuitive-Ethical Introvert",
+    "classicalPseudonym": "Yesenin",
+    "quadra": "Beta",
+    "club": "Humanitarians",
+    "temperament": "Receptive-adaptive",
+    "dichotomies": {
+      "extravert-introvert": "Introvert",
+      "intuitive-sensing": "Intuitive",
+      "logical-ethical": "Ethical",
+      "irrational-rational": "Irrational",
+      "carefree-farsighted": "Farsighted",
+      "yielding-obstinate": "Yielding",
+      "static-dynamic": "Dynamic",
+      "democratic-aristocratic": "Aristocratic",
+      "tactical-strategic": "Tactical",
+      "constructivist-emotivist": "Emotivist",
+      "positivist-negativist": "Positivist",
+      "judicious-decisive": "Decisive",
+      "subjectivist-objectivist": "Subjectivist",
+      "process-result": "Result",
+      "asking-declaring": "Asking"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Ni"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Fe"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Si"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Te"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Se"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Ti"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Ne"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Fi"
+      }
+    ]
+  },
+  "SEE": {
+    "code": "SEE",
+    "name": "Sensory-Ethical Extravert",
+    "classicalPseudonym": "Napoleon",
+    "quadra": "Gamma",
+    "club": "Socials",
+    "temperament": "Flexible-manoeuvring",
+    "dichotomies": {
+      "extravert-introvert": "Extravert",
+      "intuitive-sensing": "Sensing",
+      "logical-ethical": "Ethical",
+      "irrational-rational": "Irrational",
+      "carefree-farsighted": "Farsighted",
+      "yielding-obstinate": "Obstinate",
+      "static-dynamic": "Static",
+      "democratic-aristocratic": "Democratic",
+      "tactical-strategic": "Strategic",
+      "constructivist-emotivist": "Emotivist",
+      "positivist-negativist": "Positivist",
+      "judicious-decisive": "Decisive",
+      "subjectivist-objectivist": "Objectivist",
+      "process-result": "Process",
+      "asking-declaring": "Asking"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Se"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Fi"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Ne"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Ti"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Ni"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Te"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Si"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Fe"
+      }
+    ]
+  },
+  "ILI": {
+    "code": "ILI",
+    "name": "Intuitive-Logical Introvert",
+    "classicalPseudonym": "Balzac",
+    "quadra": "Gamma",
+    "club": "Researchers",
+    "temperament": "Receptive-adaptive",
+    "dichotomies": {
+      "extravert-introvert": "Introvert",
+      "intuitive-sensing": "Intuitive",
+      "logical-ethical": "Logical",
+      "irrational-rational": "Irrational",
+      "carefree-farsighted": "Farsighted",
+      "yielding-obstinate": "Obstinate",
+      "static-dynamic": "Dynamic",
+      "democratic-aristocratic": "Democratic",
+      "tactical-strategic": "Tactical",
+      "constructivist-emotivist": "Constructivist",
+      "positivist-negativist": "Negativist",
+      "judicious-decisive": "Decisive",
+      "subjectivist-objectivist": "Objectivist",
+      "process-result": "Process",
+      "asking-declaring": "Declaring"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Ni"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Te"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Si"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Fe"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Se"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Fi"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Ne"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Ti"
+      }
+    ]
+  },
+  "LIE": {
+    "code": "LIE",
+    "name": "Logical-Intuitive Extravert",
+    "classicalPseudonym": "Jack London",
+    "quadra": "Gamma",
+    "club": "Researchers",
+    "temperament": "Linear-assertive",
+    "dichotomies": {
+      "extravert-introvert": "Extravert",
+      "intuitive-sensing": "Intuitive",
+      "logical-ethical": "Logical",
+      "irrational-rational": "Rational",
+      "carefree-farsighted": "Carefree",
+      "yielding-obstinate": "Yielding",
+      "static-dynamic": "Dynamic",
+      "democratic-aristocratic": "Democratic",
+      "tactical-strategic": "Strategic",
+      "constructivist-emotivist": "Emotivist",
+      "positivist-negativist": "Positivist",
+      "judicious-decisive": "Decisive",
+      "subjectivist-objectivist": "Objectivist",
+      "process-result": "Result",
+      "asking-declaring": "Declaring"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Te"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Ni"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Fe"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Si"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Fi"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Se"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Ti"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Ne"
+      }
+    ]
+  },
+  "ESI": {
+    "code": "ESI",
+    "name": "Ethical-Sensory Introvert",
+    "classicalPseudonym": "Dreiser",
+    "quadra": "Gamma",
+    "club": "Socials",
+    "temperament": "Balanced-stable",
+    "dichotomies": {
+      "extravert-introvert": "Introvert",
+      "intuitive-sensing": "Sensing",
+      "logical-ethical": "Ethical",
+      "irrational-rational": "Rational",
+      "carefree-farsighted": "Carefree",
+      "yielding-obstinate": "Yielding",
+      "static-dynamic": "Static",
+      "democratic-aristocratic": "Democratic",
+      "tactical-strategic": "Tactical",
+      "constructivist-emotivist": "Constructivist",
+      "positivist-negativist": "Negativist",
+      "judicious-decisive": "Decisive",
+      "subjectivist-objectivist": "Objectivist",
+      "process-result": "Result",
+      "asking-declaring": "Asking"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Fi"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Se"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Ti"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Ne"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Te"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Ni"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Fe"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Si"
+      }
+    ]
+  },
+  "LSE": {
+    "code": "LSE",
+    "name": "Logical-Sensory Extravert",
+    "classicalPseudonym": "Stierlitz",
+    "quadra": "Delta",
+    "club": "Pragmatists",
+    "temperament": "Linear-assertive",
+    "dichotomies": {
+      "extravert-introvert": "Extravert",
+      "intuitive-sensing": "Sensing",
+      "logical-ethical": "Logical",
+      "irrational-rational": "Rational",
+      "carefree-farsighted": "Farsighted",
+      "yielding-obstinate": "Yielding",
+      "static-dynamic": "Dynamic",
+      "democratic-aristocratic": "Aristocratic",
+      "tactical-strategic": "Tactical",
+      "constructivist-emotivist": "Emotivist",
+      "positivist-negativist": "Negativist",
+      "judicious-decisive": "Judicious",
+      "subjectivist-objectivist": "Objectivist",
+      "process-result": "Process",
+      "asking-declaring": "Asking"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Te"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Si"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Fe"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Ni"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Fi"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Ne"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Ti"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Se"
+      }
+    ]
+  },
+  "EII": {
+    "code": "EII",
+    "name": "Ethical-Intuitive Introvert",
+    "classicalPseudonym": "Dostoevsky",
+    "quadra": "Delta",
+    "club": "Humanitarians",
+    "temperament": "Balanced-stable",
+    "dichotomies": {
+      "extravert-introvert": "Introvert",
+      "intuitive-sensing": "Intuitive",
+      "logical-ethical": "Ethical",
+      "irrational-rational": "Rational",
+      "carefree-farsighted": "Farsighted",
+      "yielding-obstinate": "Yielding",
+      "static-dynamic": "Static",
+      "democratic-aristocratic": "Aristocratic",
+      "tactical-strategic": "Strategic",
+      "constructivist-emotivist": "Constructivist",
+      "positivist-negativist": "Positivist",
+      "judicious-decisive": "Judicious",
+      "subjectivist-objectivist": "Objectivist",
+      "process-result": "Process",
+      "asking-declaring": "Declaring"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Fi"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Ne"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Ti"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Se"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Te"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Si"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Fe"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Ni"
+      }
+    ]
+  },
+  "IEE": {
+    "code": "IEE",
+    "name": "Intuitive-Ethical Extravert",
+    "classicalPseudonym": "Huxley",
+    "quadra": "Delta",
+    "club": "Humanitarians",
+    "temperament": "Flexible-manoeuvring",
+    "dichotomies": {
+      "extravert-introvert": "Extravert",
+      "intuitive-sensing": "Intuitive",
+      "logical-ethical": "Ethical",
+      "irrational-rational": "Irrational",
+      "carefree-farsighted": "Carefree",
+      "yielding-obstinate": "Obstinate",
+      "static-dynamic": "Static",
+      "democratic-aristocratic": "Aristocratic",
+      "tactical-strategic": "Tactical",
+      "constructivist-emotivist": "Emotivist",
+      "positivist-negativist": "Negativist",
+      "judicious-decisive": "Judicious",
+      "subjectivist-objectivist": "Objectivist",
+      "process-result": "Result",
+      "asking-declaring": "Declaring"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Ne"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Fi"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Se"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Ti"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Si"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Te"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Ni"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Fe"
+      }
+    ]
+  },
+  "SLI": {
+    "code": "SLI",
+    "name": "Sensory-Logical Introvert",
+    "classicalPseudonym": "Gabin",
+    "quadra": "Delta",
+    "club": "Pragmatists",
+    "temperament": "Receptive-adaptive",
+    "dichotomies": {
+      "extravert-introvert": "Introvert",
+      "intuitive-sensing": "Sensing",
+      "logical-ethical": "Logical",
+      "irrational-rational": "Irrational",
+      "carefree-farsighted": "Carefree",
+      "yielding-obstinate": "Obstinate",
+      "static-dynamic": "Dynamic",
+      "democratic-aristocratic": "Aristocratic",
+      "tactical-strategic": "Strategic",
+      "constructivist-emotivist": "Constructivist",
+      "positivist-negativist": "Positivist",
+      "judicious-decisive": "Judicious",
+      "subjectivist-objectivist": "Objectivist",
+      "process-result": "Result",
+      "asking-declaring": "Asking"
+    },
+    "modelA": [
+      {
+        "position": 1,
+        "block": "Ego",
+        "function": "Leading",
+        "dimensionality": 4,
+        "element": "Si"
+      },
+      {
+        "position": 2,
+        "block": "Ego",
+        "function": "Creative",
+        "dimensionality": 3,
+        "element": "Te"
+      },
+      {
+        "position": 3,
+        "block": "Super-ego",
+        "function": "Role",
+        "dimensionality": 2,
+        "element": "Ni"
+      },
+      {
+        "position": 4,
+        "block": "Super-ego",
+        "function": "Vulnerable",
+        "dimensionality": 1,
+        "element": "Fe"
+      },
+      {
+        "position": 5,
+        "block": "Super-id",
+        "function": "Suggestive",
+        "dimensionality": 1,
+        "element": "Ne"
+      },
+      {
+        "position": 6,
+        "block": "Super-id",
+        "function": "Activating",
+        "dimensionality": 2,
+        "element": "Fi"
+      },
+      {
+        "position": 7,
+        "block": "Id",
+        "function": "Ignoring",
+        "dimensionality": 3,
+        "element": "Se"
+      },
+      {
+        "position": 8,
+        "block": "Id",
+        "function": "Demonstrative",
+        "dimensionality": 4,
+        "element": "Ti"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "quadras": {
+    "Alpha": [
+      "ILE",
+      "SEI",
+      "ESE",
+      "LII"
+    ],
+    "Beta": [
+      "EIE",
+      "LSI",
+      "SLE",
+      "IEI"
+    ],
+    "Gamma": [
+      "SEE",
+      "ILI",
+      "LIE",
+      "ESI"
+    ],
+    "Delta": [
+      "LSE",
+      "EII",
+      "IEE",
+      "SLI"
+    ]
+  },
+  "clubs": {
+    "Researchers": [
+      "ILE",
+      "LII",
+      "ILI",
+      "LIE"
+    ],
+    "Socials": [
+      "SEI",
+      "ESE",
+      "SEE",
+      "ESI"
+    ],
+    "Humanitarians": [
+      "EIE",
+      "IEI",
+      "EII",
+      "IEE"
+    ],
+    "Pragmatists": [
+      "LSI",
+      "SLE",
+      "LSE",
+      "SLI"
+    ]
+  },
+  "temperaments": {
+    "Flexible-manoeuvring": [
+      "ILE",
+      "SLE",
+      "SEE",
+      "IEE"
+    ],
+    "Linear-assertive": [
+      "ESE",
+      "EIE",
+      "LIE",
+      "LSE"
+    ],
+    "Receptive-adaptive": [
+      "SEI",
+      "IEI",
+      "ILI",
+      "SLI"
+    ],
+    "Balanced-stable": [
+      "LII",
+      "LSI",
+      "ESI",
+      "EII"
+    ]
+  }
+}

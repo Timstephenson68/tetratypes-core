@@ -1,0 +1,184 @@
+[
+  {
+    "id": "extravert-introvert",
+    "poles": [
+      "Extravert",
+      "Introvert"
+    ],
+    "product": [
+      "E"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  },
+  {
+    "id": "intuitive-sensing",
+    "poles": [
+      "Intuitive",
+      "Sensing"
+    ],
+    "product": [
+      "N"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  },
+  {
+    "id": "logical-ethical",
+    "poles": [
+      "Logical",
+      "Ethical"
+    ],
+    "product": [
+      "T"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  },
+  {
+    "id": "irrational-rational",
+    "poles": [
+      "Irrational",
+      "Rational"
+    ],
+    "product": [
+      "P"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  },
+  {
+    "id": "carefree-farsighted",
+    "poles": [
+      "Carefree",
+      "Farsighted"
+    ],
+    "product": [
+      "E",
+      "N"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  },
+  {
+    "id": "yielding-obstinate",
+    "poles": [
+      "Yielding",
+      "Obstinate"
+    ],
+    "product": [
+      "E",
+      "T"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  },
+  {
+    "id": "static-dynamic",
+    "poles": [
+      "Static",
+      "Dynamic"
+    ],
+    "product": [
+      "E",
+      "P"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  },
+  {
+    "id": "democratic-aristocratic",
+    "poles": [
+      "Democratic",
+      "Aristocratic"
+    ],
+    "product": [
+      "N",
+      "T"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  },
+  {
+    "id": "tactical-strategic",
+    "poles": [
+      "Tactical",
+      "Strategic"
+    ],
+    "product": [
+      "N",
+      "P"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  },
+  {
+    "id": "constructivist-emotivist",
+    "poles": [
+      "Constructivist",
+      "Emotivist"
+    ],
+    "product": [
+      "T",
+      "P"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  },
+  {
+    "id": "positivist-negativist",
+    "poles": [
+      "Positivist",
+      "Negativist"
+    ],
+    "product": [
+      "E",
+      "N",
+      "T"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  },
+  {
+    "id": "judicious-decisive",
+    "poles": [
+      "Judicious",
+      "Decisive"
+    ],
+    "product": [
+      "E",
+      "N",
+      "P"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  },
+  {
+    "id": "subjectivist-objectivist",
+    "poles": [
+      "Subjectivist",
+      "Objectivist"
+    ],
+    "product": [
+      "E",
+      "T",
+      "P"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  },
+  {
+    "id": "process-result",
+    "poles": [
+      "Process",
+      "Result"
+    ],
+    "product": [
+      "N",
+      "T",
+      "P"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  },
+  {
+    "id": "asking-declaring",
+    "poles": [
+      "Asking",
+      "Declaring"
+    ],
+    "product": [
+      "E",
+      "N",
+      "T",
+      "P"
+    ],
+    "note": "Pole 1 when the product of the listed base values is +1. Base values: E (+1 extravert), N (+1 intuitive), T (+1 logical), P (+1 irrational)."
+  }
+]

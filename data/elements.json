@@ -1,0 +1,82 @@
+{
+  "Ne": {
+    "code": "Ne",
+    "name": "Extraverted intuition",
+    "classicalName": "intuition of possibilities",
+    "symbol": "black triangle",
+    "attitude": "Extraverted",
+    "domain": "Intuition",
+    "rationality": "Irrational",
+    "staticDynamic": "Static"
+  },
+  "Ni": {
+    "code": "Ni",
+    "name": "Introverted intuition",
+    "classicalName": "intuition of time",
+    "symbol": "white triangle",
+    "attitude": "Introverted",
+    "domain": "Intuition",
+    "rationality": "Irrational",
+    "staticDynamic": "Dynamic"
+  },
+  "Se": {
+    "code": "Se",
+    "name": "Extraverted sensing",
+    "classicalName": "volitional sensing",
+    "symbol": "black circle",
+    "attitude": "Extraverted",
+    "domain": "Sensing",
+    "rationality": "Irrational",
+    "staticDynamic": "Static"
+  },
+  "Si": {
+    "code": "Si",
+    "name": "Introverted sensing",
+    "classicalName": "sensing of sensations",
+    "symbol": "white circle",
+    "attitude": "Introverted",
+    "domain": "Sensing",
+    "rationality": "Irrational",
+    "staticDynamic": "Dynamic"
+  },
+  "Te": {
+    "code": "Te",
+    "name": "Extraverted logic",
+    "classicalName": "business logic",
+    "symbol": "black square",
+    "attitude": "Extraverted",
+    "domain": "Logic",
+    "rationality": "Rational",
+    "staticDynamic": "Dynamic"
+  },
+  "Ti": {
+    "code": "Ti",
+    "name": "Introverted logic",
+    "classicalName": "structural logic",
+    "symbol": "white square",
+    "attitude": "Introverted",
+    "domain": "Logic",
+    "rationality": "Rational",
+    "staticDynamic": "Static"
+  },
+  "Fe": {
+    "code": "Fe",
+    "name": "Extraverted ethics",
+    "classicalName": "ethics of emotions",
+    "symbol": "black angle",
+    "attitude": "Extraverted",
+    "domain": "Ethics",
+    "rationality": "Rational",
+    "staticDynamic": "Dynamic"
+  },
+  "Fi": {
+    "code": "Fi",
+    "name": "Introverted ethics",
+    "classicalName": "ethics of relations",
+    "symbol": "white angle",
+    "attitude": "Introverted",
+    "domain": "Ethics",
+    "rationality": "Rational",
+    "staticDynamic": "Static"
+  }
+}

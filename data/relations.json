@@ -1,0 +1,869 @@
+{
+  "note": "matrix[A][B] gives the relation of A to B. For asymmetric relations, role is the role A plays towards B.",
+  "matrix": {
+    "ILE": {
+      "ILE": {
+        "relation": "Identity"
+      },
+      "SEI": {
+        "relation": "Duality"
+      },
+      "ESE": {
+        "relation": "Activation"
+      },
+      "LII": {
+        "relation": "Mirror"
+      },
+      "EIE": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "LSI": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "SLE": {
+        "relation": "Business"
+      },
+      "IEI": {
+        "relation": "Illusionary"
+      },
+      "SEE": {
+        "relation": "Super-ego"
+      },
+      "ILI": {
+        "relation": "Extinguishment"
+      },
+      "LIE": {
+        "relation": "Quasi-identity"
+      },
+      "ESI": {
+        "relation": "Conflict"
+      },
+      "LSE": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "EII": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "IEE": {
+        "relation": "Kindred"
+      },
+      "SLI": {
+        "relation": "Semi-duality"
+      }
+    },
+    "SEI": {
+      "ILE": {
+        "relation": "Duality"
+      },
+      "SEI": {
+        "relation": "Identity"
+      },
+      "ESE": {
+        "relation": "Mirror"
+      },
+      "LII": {
+        "relation": "Activation"
+      },
+      "EIE": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "LSI": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "SLE": {
+        "relation": "Illusionary"
+      },
+      "IEI": {
+        "relation": "Business"
+      },
+      "SEE": {
+        "relation": "Extinguishment"
+      },
+      "ILI": {
+        "relation": "Super-ego"
+      },
+      "LIE": {
+        "relation": "Conflict"
+      },
+      "ESI": {
+        "relation": "Quasi-identity"
+      },
+      "LSE": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "EII": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "IEE": {
+        "relation": "Semi-duality"
+      },
+      "SLI": {
+        "relation": "Kindred"
+      }
+    },
+    "ESE": {
+      "ILE": {
+        "relation": "Activation"
+      },
+      "SEI": {
+        "relation": "Mirror"
+      },
+      "ESE": {
+        "relation": "Identity"
+      },
+      "LII": {
+        "relation": "Duality"
+      },
+      "EIE": {
+        "relation": "Kindred"
+      },
+      "LSI": {
+        "relation": "Semi-duality"
+      },
+      "SLE": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "IEI": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "SEE": {
+        "relation": "Quasi-identity"
+      },
+      "ILI": {
+        "relation": "Conflict"
+      },
+      "LIE": {
+        "relation": "Super-ego"
+      },
+      "ESI": {
+        "relation": "Extinguishment"
+      },
+      "LSE": {
+        "relation": "Business"
+      },
+      "EII": {
+        "relation": "Illusionary"
+      },
+      "IEE": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "SLI": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      }
+    },
+    "LII": {
+      "ILE": {
+        "relation": "Mirror"
+      },
+      "SEI": {
+        "relation": "Activation"
+      },
+      "ESE": {
+        "relation": "Duality"
+      },
+      "LII": {
+        "relation": "Identity"
+      },
+      "EIE": {
+        "relation": "Semi-duality"
+      },
+      "LSI": {
+        "relation": "Kindred"
+      },
+      "SLE": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "IEI": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "SEE": {
+        "relation": "Conflict"
+      },
+      "ILI": {
+        "relation": "Quasi-identity"
+      },
+      "LIE": {
+        "relation": "Extinguishment"
+      },
+      "ESI": {
+        "relation": "Super-ego"
+      },
+      "LSE": {
+        "relation": "Illusionary"
+      },
+      "EII": {
+        "relation": "Business"
+      },
+      "IEE": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "SLI": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      }
+    },
+    "EIE": {
+      "ILE": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "SEI": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "ESE": {
+        "relation": "Kindred"
+      },
+      "LII": {
+        "relation": "Semi-duality"
+      },
+      "EIE": {
+        "relation": "Identity"
+      },
+      "LSI": {
+        "relation": "Duality"
+      },
+      "SLE": {
+        "relation": "Activation"
+      },
+      "IEI": {
+        "relation": "Mirror"
+      },
+      "SEE": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "ILI": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "LIE": {
+        "relation": "Business"
+      },
+      "ESI": {
+        "relation": "Illusionary"
+      },
+      "LSE": {
+        "relation": "Super-ego"
+      },
+      "EII": {
+        "relation": "Extinguishment"
+      },
+      "IEE": {
+        "relation": "Quasi-identity"
+      },
+      "SLI": {
+        "relation": "Conflict"
+      }
+    },
+    "LSI": {
+      "ILE": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "SEI": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "ESE": {
+        "relation": "Semi-duality"
+      },
+      "LII": {
+        "relation": "Kindred"
+      },
+      "EIE": {
+        "relation": "Duality"
+      },
+      "LSI": {
+        "relation": "Identity"
+      },
+      "SLE": {
+        "relation": "Mirror"
+      },
+      "IEI": {
+        "relation": "Activation"
+      },
+      "SEE": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "ILI": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "LIE": {
+        "relation": "Illusionary"
+      },
+      "ESI": {
+        "relation": "Business"
+      },
+      "LSE": {
+        "relation": "Extinguishment"
+      },
+      "EII": {
+        "relation": "Super-ego"
+      },
+      "IEE": {
+        "relation": "Conflict"
+      },
+      "SLI": {
+        "relation": "Quasi-identity"
+      }
+    },
+    "SLE": {
+      "ILE": {
+        "relation": "Business"
+      },
+      "SEI": {
+        "relation": "Illusionary"
+      },
+      "ESE": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "LII": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "EIE": {
+        "relation": "Activation"
+      },
+      "LSI": {
+        "relation": "Mirror"
+      },
+      "SLE": {
+        "relation": "Identity"
+      },
+      "IEI": {
+        "relation": "Duality"
+      },
+      "SEE": {
+        "relation": "Kindred"
+      },
+      "ILI": {
+        "relation": "Semi-duality"
+      },
+      "LIE": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "ESI": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "LSE": {
+        "relation": "Quasi-identity"
+      },
+      "EII": {
+        "relation": "Conflict"
+      },
+      "IEE": {
+        "relation": "Super-ego"
+      },
+      "SLI": {
+        "relation": "Extinguishment"
+      }
+    },
+    "IEI": {
+      "ILE": {
+        "relation": "Illusionary"
+      },
+      "SEI": {
+        "relation": "Business"
+      },
+      "ESE": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "LII": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "EIE": {
+        "relation": "Mirror"
+      },
+      "LSI": {
+        "relation": "Activation"
+      },
+      "SLE": {
+        "relation": "Duality"
+      },
+      "IEI": {
+        "relation": "Identity"
+      },
+      "SEE": {
+        "relation": "Semi-duality"
+      },
+      "ILI": {
+        "relation": "Kindred"
+      },
+      "LIE": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "ESI": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "LSE": {
+        "relation": "Conflict"
+      },
+      "EII": {
+        "relation": "Quasi-identity"
+      },
+      "IEE": {
+        "relation": "Extinguishment"
+      },
+      "SLI": {
+        "relation": "Super-ego"
+      }
+    },
+    "SEE": {
+      "ILE": {
+        "relation": "Super-ego"
+      },
+      "SEI": {
+        "relation": "Extinguishment"
+      },
+      "ESE": {
+        "relation": "Quasi-identity"
+      },
+      "LII": {
+        "relation": "Conflict"
+      },
+      "EIE": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "LSI": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "SLE": {
+        "relation": "Kindred"
+      },
+      "IEI": {
+        "relation": "Semi-duality"
+      },
+      "SEE": {
+        "relation": "Identity"
+      },
+      "ILI": {
+        "relation": "Duality"
+      },
+      "LIE": {
+        "relation": "Activation"
+      },
+      "ESI": {
+        "relation": "Mirror"
+      },
+      "LSE": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "EII": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "IEE": {
+        "relation": "Business"
+      },
+      "SLI": {
+        "relation": "Illusionary"
+      }
+    },
+    "ILI": {
+      "ILE": {
+        "relation": "Extinguishment"
+      },
+      "SEI": {
+        "relation": "Super-ego"
+      },
+      "ESE": {
+        "relation": "Conflict"
+      },
+      "LII": {
+        "relation": "Quasi-identity"
+      },
+      "EIE": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "LSI": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "SLE": {
+        "relation": "Semi-duality"
+      },
+      "IEI": {
+        "relation": "Kindred"
+      },
+      "SEE": {
+        "relation": "Duality"
+      },
+      "ILI": {
+        "relation": "Identity"
+      },
+      "LIE": {
+        "relation": "Mirror"
+      },
+      "ESI": {
+        "relation": "Activation"
+      },
+      "LSE": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "EII": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "IEE": {
+        "relation": "Illusionary"
+      },
+      "SLI": {
+        "relation": "Business"
+      }
+    },
+    "LIE": {
+      "ILE": {
+        "relation": "Quasi-identity"
+      },
+      "SEI": {
+        "relation": "Conflict"
+      },
+      "ESE": {
+        "relation": "Super-ego"
+      },
+      "LII": {
+        "relation": "Extinguishment"
+      },
+      "EIE": {
+        "relation": "Business"
+      },
+      "LSI": {
+        "relation": "Illusionary"
+      },
+      "SLE": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "IEI": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "SEE": {
+        "relation": "Activation"
+      },
+      "ILI": {
+        "relation": "Mirror"
+      },
+      "LIE": {
+        "relation": "Identity"
+      },
+      "ESI": {
+        "relation": "Duality"
+      },
+      "LSE": {
+        "relation": "Kindred"
+      },
+      "EII": {
+        "relation": "Semi-duality"
+      },
+      "IEE": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "SLI": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      }
+    },
+    "ESI": {
+      "ILE": {
+        "relation": "Conflict"
+      },
+      "SEI": {
+        "relation": "Quasi-identity"
+      },
+      "ESE": {
+        "relation": "Extinguishment"
+      },
+      "LII": {
+        "relation": "Super-ego"
+      },
+      "EIE": {
+        "relation": "Illusionary"
+      },
+      "LSI": {
+        "relation": "Business"
+      },
+      "SLE": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "IEI": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "SEE": {
+        "relation": "Mirror"
+      },
+      "ILI": {
+        "relation": "Activation"
+      },
+      "LIE": {
+        "relation": "Duality"
+      },
+      "ESI": {
+        "relation": "Identity"
+      },
+      "LSE": {
+        "relation": "Semi-duality"
+      },
+      "EII": {
+        "relation": "Kindred"
+      },
+      "IEE": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "SLI": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      }
+    },
+    "LSE": {
+      "ILE": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "SEI": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "ESE": {
+        "relation": "Business"
+      },
+      "LII": {
+        "relation": "Illusionary"
+      },
+      "EIE": {
+        "relation": "Super-ego"
+      },
+      "LSI": {
+        "relation": "Extinguishment"
+      },
+      "SLE": {
+        "relation": "Quasi-identity"
+      },
+      "IEI": {
+        "relation": "Conflict"
+      },
+      "SEE": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "ILI": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "LIE": {
+        "relation": "Kindred"
+      },
+      "ESI": {
+        "relation": "Semi-duality"
+      },
+      "LSE": {
+        "relation": "Identity"
+      },
+      "EII": {
+        "relation": "Duality"
+      },
+      "IEE": {
+        "relation": "Activation"
+      },
+      "SLI": {
+        "relation": "Mirror"
+      }
+    },
+    "EII": {
+      "ILE": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "SEI": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "ESE": {
+        "relation": "Illusionary"
+      },
+      "LII": {
+        "relation": "Business"
+      },
+      "EIE": {
+        "relation": "Extinguishment"
+      },
+      "LSI": {
+        "relation": "Super-ego"
+      },
+      "SLE": {
+        "relation": "Conflict"
+      },
+      "IEI": {
+        "relation": "Quasi-identity"
+      },
+      "SEE": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "ILI": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "LIE": {
+        "relation": "Semi-duality"
+      },
+      "ESI": {
+        "relation": "Kindred"
+      },
+      "LSE": {
+        "relation": "Duality"
+      },
+      "EII": {
+        "relation": "Identity"
+      },
+      "IEE": {
+        "relation": "Mirror"
+      },
+      "SLI": {
+        "relation": "Activation"
+      }
+    },
+    "IEE": {
+      "ILE": {
+        "relation": "Kindred"
+      },
+      "SEI": {
+        "relation": "Semi-duality"
+      },
+      "ESE": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "LII": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "EIE": {
+        "relation": "Quasi-identity"
+      },
+      "LSI": {
+        "relation": "Conflict"
+      },
+      "SLE": {
+        "relation": "Super-ego"
+      },
+      "IEI": {
+        "relation": "Extinguishment"
+      },
+      "SEE": {
+        "relation": "Business"
+      },
+      "ILI": {
+        "relation": "Illusionary"
+      },
+      "LIE": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "ESI": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "LSE": {
+        "relation": "Activation"
+      },
+      "EII": {
+        "relation": "Mirror"
+      },
+      "IEE": {
+        "relation": "Identity"
+      },
+      "SLI": {
+        "relation": "Duality"
+      }
+    },
+    "SLI": {
+      "ILE": {
+        "relation": "Semi-duality"
+      },
+      "SEI": {
+        "relation": "Kindred"
+      },
+      "ESE": {
+        "relation": "Supervision",
+        "role": "supervisee"
+      },
+      "LII": {
+        "relation": "Benefit",
+        "role": "beneficiary"
+      },
+      "EIE": {
+        "relation": "Conflict"
+      },
+      "LSI": {
+        "relation": "Quasi-identity"
+      },
+      "SLE": {
+        "relation": "Extinguishment"
+      },
+      "IEI": {
+        "relation": "Super-ego"
+      },
+      "SEE": {
+        "relation": "Illusionary"
+      },
+      "ILI": {
+        "relation": "Business"
+      },
+      "LIE": {
+        "relation": "Supervision",
+        "role": "supervisor"
+      },
+      "ESI": {
+        "relation": "Benefit",
+        "role": "benefactor"
+      },
+      "LSE": {
+        "relation": "Mirror"
+      },
+      "EII": {
+        "relation": "Activation"
+      },
+      "IEE": {
+        "relation": "Duality"
+      },
+      "SLI": {
+        "relation": "Identity"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "tetratypes-core",
+  "version": "0.1.0",
+  "description": "Model A socionics reference data used by TetraTypes: elements, type models, intertype relations, Reinin dichotomies and small groups, with tests that derive each from Model A's rules.",
+  "license": "MIT",
+  "author": "Timothy Stephenson",
+  "homepage": "https://tetratypes.org.uk",
+  "scripts": { "test": "node test/structure.test.js" }
+}
