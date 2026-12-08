@@ -1,0 +1,434 @@
+{
+  "ILE": {
+    "code": "ILE",
+    "capacities": {
+      "Preeminent": "Mind",
+      "Auxiliary": "Body",
+      "Contributive": "Spirit",
+      "Inferior": "Aura"
+    },
+    "layout": {
+      "A1": "Ne(T.)",
+      "A2": "Ti(N.)",
+      "A3": "Ni(T.)",
+      "A4": "Te(N.)",
+      "B1": "Se(T.)",
+      "B2": "Ti(S.)",
+      "B3": "Si(T.)",
+      "B4": "Te(S.)",
+      "C1": "Ne(F.)",
+      "C2": "Fi(N.)",
+      "C3": "Ni(F.)",
+      "C4": "Fe(N.)",
+      "D1": "Se(F.)",
+      "D2": "Fi(S.)",
+      "D3": "Si(F.)",
+      "D4": "Fe(S.)"
+    }
+  },
+  "SEI": {
+    "code": "SEI",
+    "capacities": {
+      "Preeminent": "Aura",
+      "Auxiliary": "Spirit",
+      "Contributive": "Body",
+      "Inferior": "Mind"
+    },
+    "layout": {
+      "A1": "Si(F.)",
+      "A2": "Fe(S.)",
+      "A3": "Se(F.)",
+      "A4": "Fi(S.)",
+      "B1": "Ni(F.)",
+      "B2": "Fe(N.)",
+      "B3": "Ne(F.)",
+      "B4": "Fi(N.)",
+      "C1": "Si(T.)",
+      "C2": "Te(S.)",
+      "C3": "Se(T.)",
+      "C4": "Ti(S.)",
+      "D1": "Ni(T.)",
+      "D2": "Te(N.)",
+      "D3": "Ne(T.)",
+      "D4": "Ti(N.)"
+    }
+  },
+  "ESE": {
+    "code": "ESE",
+    "capacities": {
+      "Preeminent": "Aura",
+      "Auxiliary": "Spirit",
+      "Contributive": "Body",
+      "Inferior": "Mind"
+    },
+    "layout": {
+      "A1": "Fe(S.)",
+      "A2": "Si(F.)",
+      "A3": "Fi(S.)",
+      "A4": "Se(F.)",
+      "B1": "Fe(N.)",
+      "B2": "Ni(F.)",
+      "B3": "Fi(N.)",
+      "B4": "Ne(F.)",
+      "C1": "Te(S.)",
+      "C2": "Si(T.)",
+      "C3": "Ti(S.)",
+      "C4": "Se(T.)",
+      "D1": "Te(N.)",
+      "D2": "Ni(T.)",
+      "D3": "Ti(N.)",
+      "D4": "Ne(T.)"
+    }
+  },
+  "LII": {
+    "code": "LII",
+    "capacities": {
+      "Preeminent": "Mind",
+      "Auxiliary": "Body",
+      "Contributive": "Spirit",
+      "Inferior": "Aura"
+    },
+    "layout": {
+      "A1": "Ti(N.)",
+      "A2": "Ne(T.)",
+      "A3": "Te(N.)",
+      "A4": "Ni(T.)",
+      "B1": "Ti(S.)",
+      "B2": "Se(T.)",
+      "B3": "Te(S.)",
+      "B4": "Si(T.)",
+      "C1": "Fi(N.)",
+      "C2": "Ne(F.)",
+      "C3": "Fe(N.)",
+      "C4": "Ni(F.)",
+      "D1": "Fi(S.)",
+      "D2": "Se(F.)",
+      "D3": "Fe(S.)",
+      "D4": "Si(F.)"
+    }
+  },
+  "EIE": {
+    "code": "EIE",
+    "capacities": {
+      "Preeminent": "Spirit",
+      "Auxiliary": "Aura",
+      "Contributive": "Mind",
+      "Inferior": "Body"
+    },
+    "layout": {
+      "A1": "Fe(N.)",
+      "A2": "Ni(F.)",
+      "A3": "Fi(N.)",
+      "A4": "Ne(F.)",
+      "B1": "Fe(S.)",
+      "B2": "Si(F.)",
+      "B3": "Fi(S.)",
+      "B4": "Se(F.)",
+      "C1": "Te(N.)",
+      "C2": "Ni(T.)",
+      "C3": "Ti(N.)",
+      "C4": "Ne(T.)",
+      "D1": "Te(S.)",
+      "D2": "Si(T.)",
+      "D3": "Ti(S.)",
+      "D4": "Se(T.)"
+    }
+  },
+  "LSI": {
+    "code": "LSI",
+    "capacities": {
+      "Preeminent": "Body",
+      "Auxiliary": "Mind",
+      "Contributive": "Aura",
+      "Inferior": "Spirit"
+    },
+    "layout": {
+      "A1": "Ti(S.)",
+      "A2": "Se(T.)",
+      "A3": "Te(S.)",
+      "A4": "Si(T.)",
+      "B1": "Ti(N.)",
+      "B2": "Ne(T.)",
+      "B3": "Te(N.)",
+      "B4": "Ni(T.)",
+      "C1": "Fi(S.)",
+      "C2": "Se(F.)",
+      "C3": "Fe(S.)",
+      "C4": "Si(F.)",
+      "D1": "Fi(N.)",
+      "D2": "Ne(F.)",
+      "D3": "Fe(N.)",
+      "D4": "Ni(F.)"
+    }
+  },
+  "SLE": {
+    "code": "SLE",
+    "capacities": {
+      "Preeminent": "Body",
+      "Auxiliary": "Mind",
+      "Contributive": "Aura",
+      "Inferior": "Spirit"
+    },
+    "layout": {
+      "A1": "Se(T.)",
+      "A2": "Ti(S.)",
+      "A3": "Si(T.)",
+      "A4": "Te(S.)",
+      "B1": "Ne(T.)",
+      "B2": "Ti(N.)",
+      "B3": "Ni(T.)",
+      "B4": "Te(N.)",
+      "C1": "Se(F.)",
+      "C2": "Fi(S.)",
+      "C3": "Si(F.)",
+      "C4": "Fe(S.)",
+      "D1": "Ne(F.)",
+      "D2": "Fi(N.)",
+      "D3": "Ni(F.)",
+      "D4": "Fe(N.)"
+    }
+  },
+  "IEI": {
+    "code": "IEI",
+    "capacities": {
+      "Preeminent": "Spirit",
+      "Auxiliary": "Aura",
+      "Contributive": "Mind",
+      "Inferior": "Body"
+    },
+    "layout": {
+      "A1": "Ni(F.)",
+      "A2": "Fe(N.)",
+      "A3": "Ne(F.)",
+      "A4": "Fi(N.)",
+      "B1": "Si(F.)",
+      "B2": "Fe(S.)",
+      "B3": "Se(F.)",
+      "B4": "Fi(S.)",
+      "C1": "Ni(T.)",
+      "C2": "Te(N.)",
+      "C3": "Ne(T.)",
+      "C4": "Ti(N.)",
+      "D1": "Si(T.)",
+      "D2": "Te(S.)",
+      "D3": "Se(T.)",
+      "D4": "Ti(S.)"
+    }
+  },
+  "SEE": {
+    "code": "SEE",
+    "capacities": {
+      "Preeminent": "Aura",
+      "Auxiliary": "Spirit",
+      "Contributive": "Body",
+      "Inferior": "Mind"
+    },
+    "layout": {
+      "A1": "Se(F.)",
+      "A2": "Fi(S.)",
+      "A3": "Si(F.)",
+      "A4": "Fe(S.)",
+      "B1": "Ne(F.)",
+      "B2": "Fi(N.)",
+      "B3": "Ni(F.)",
+      "B4": "Fe(N.)",
+      "C1": "Se(T.)",
+      "C2": "Ti(S.)",
+      "C3": "Si(T.)",
+      "C4": "Te(S.)",
+      "D1": "Ne(T.)",
+      "D2": "Ti(N.)",
+      "D3": "Ni(T.)",
+      "D4": "Te(N.)"
+    }
+  },
+  "ILI": {
+    "code": "ILI",
+    "capacities": {
+      "Preeminent": "Mind",
+      "Auxiliary": "Body",
+      "Contributive": "Spirit",
+      "Inferior": "Aura"
+    },
+    "layout": {
+      "A1": "Ni(T.)",
+      "A2": "Te(N.)",
+      "A3": "Ne(T.)",
+      "A4": "Ti(N.)",
+      "B1": "Si(T.)",
+      "B2": "Te(S.)",
+      "B3": "Se(T.)",
+      "B4": "Ti(S.)",
+      "C1": "Ni(F.)",
+      "C2": "Fe(N.)",
+      "C3": "Ne(F.)",
+      "C4": "Fi(N.)",
+      "D1": "Si(F.)",
+      "D2": "Fe(S.)",
+      "D3": "Se(F.)",
+      "D4": "Fi(S.)"
+    }
+  },
+  "LIE": {
+    "code": "LIE",
+    "capacities": {
+      "Preeminent": "Mind",
+      "Auxiliary": "Body",
+      "Contributive": "Spirit",
+      "Inferior": "Aura"
+    },
+    "layout": {
+      "A1": "Te(N.)",
+      "A2": "Ni(T.)",
+      "A3": "Ti(N.)",
+      "A4": "Ne(T.)",
+      "B1": "Te(S.)",
+      "B2": "Si(T.)",
+      "B3": "Ti(S.)",
+      "B4": "Se(T.)",
+      "C1": "Fe(N.)",
+      "C2": "Ni(F.)",
+      "C3": "Fi(N.)",
+      "C4": "Ne(F.)",
+      "D1": "Fe(S.)",
+      "D2": "Si(F.)",
+      "D3": "Fi(S.)",
+      "D4": "Se(F.)"
+    }
+  },
+  "ESI": {
+    "code": "ESI",
+    "capacities": {
+      "Preeminent": "Aura",
+      "Auxiliary": "Spirit",
+      "Contributive": "Body",
+      "Inferior": "Mind"
+    },
+    "layout": {
+      "A1": "Fi(S.)",
+      "A2": "Se(F.)",
+      "A3": "Fe(S.)",
+      "A4": "Si(F.)",
+      "B1": "Fi(N.)",
+      "B2": "Ne(F.)",
+      "B3": "Fe(N.)",
+      "B4": "Ni(F.)",
+      "C1": "Ti(S.)",
+      "C2": "Se(T.)",
+      "C3": "Te(S.)",
+      "C4": "Si(T.)",
+      "D1": "Ti(N.)",
+      "D2": "Ne(T.)",
+      "D3": "Te(N.)",
+      "D4": "Ni(T.)"
+    }
+  },
+  "LSE": {
+    "code": "LSE",
+    "capacities": {
+      "Preeminent": "Body",
+      "Auxiliary": "Mind",
+      "Contributive": "Aura",
+      "Inferior": "Spirit"
+    },
+    "layout": {
+      "A1": "Te(S.)",
+      "A2": "Si(T.)",
+      "A3": "Ti(S.)",
+      "A4": "Se(T.)",
+      "B1": "Te(N.)",
+      "B2": "Ni(T.)",
+      "B3": "Ti(N.)",
+      "B4": "Ne(T.)",
+      "C1": "Fe(S.)",
+      "C2": "Si(F.)",
+      "C3": "Fi(S.)",
+      "C4": "Se(F.)",
+      "D1": "Fe(N.)",
+      "D2": "Ni(F.)",
+      "D3": "Fi(N.)",
+      "D4": "Ne(F.)"
+    }
+  },
+  "EII": {
+    "code": "EII",
+    "capacities": {
+      "Preeminent": "Spirit",
+      "Auxiliary": "Aura",
+      "Contributive": "Mind",
+      "Inferior": "Body"
+    },
+    "layout": {
+      "A1": "Fi(N.)",
+      "A2": "Ne(F.)",
+      "A3": "Fe(N.)",
+      "A4": "Ni(F.)",
+      "B1": "Fi(S.)",
+      "B2": "Se(F.)",
+      "B3": "Fe(S.)",
+      "B4": "Si(F.)",
+      "C1": "Ti(N.)",
+      "C2": "Ne(T.)",
+      "C3": "Te(N.)",
+      "C4": "Ni(T.)",
+      "D1": "Ti(S.)",
+      "D2": "Se(T.)",
+      "D3": "Te(S.)",
+      "D4": "Si(T.)"
+    }
+  },
+  "IEE": {
+    "code": "IEE",
+    "capacities": {
+      "Preeminent": "Spirit",
+      "Auxiliary": "Aura",
+      "Contributive": "Mind",
+      "Inferior": "Body"
+    },
+    "layout": {
+      "A1": "Ne(F.)",
+      "A2": "Fi(N.)",
+      "A3": "Ni(F.)",
+      "A4": "Fe(N.)",
+      "B1": "Se(F.)",
+      "B2": "Fi(S.)",
+      "B3": "Si(F.)",
+      "B4": "Fe(S.)",
+      "C1": "Ne(T.)",
+      "C2": "Ti(N.)",
+      "C3": "Ni(T.)",
+      "C4": "Te(N.)",
+      "D1": "Se(T.)",
+      "D2": "Ti(S.)",
+      "D3": "Si(T.)",
+      "D4": "Te(S.)"
+    }
+  },
+  "SLI": {
+    "code": "SLI",
+    "capacities": {
+      "Preeminent": "Body",
+      "Auxiliary": "Mind",
+      "Contributive": "Aura",
+      "Inferior": "Spirit"
+    },
+    "layout": {
+      "A1": "Si(T.)",
+      "A2": "Te(S.)",
+      "A3": "Se(T.)",
+      "A4": "Ti(S.)",
+      "B1": "Ni(T.)",
+      "B2": "Te(N.)",
+      "B3": "Ne(T.)",
+      "B4": "Ti(N.)",
+      "C1": "Si(F.)",
+      "C2": "Fe(S.)",
+      "C3": "Se(F.)",
+      "C4": "Fi(S.)",
+      "D1": "Ni(F.)",
+      "D2": "Fe(N.)",
+      "D3": "Ne(F.)",
+      "D4": "Fi(N.)"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # tetratypes-core
 
-The Model A reference data behind [TetraTypes](https://tetratypes.org.uk), an independent socionics site. Every typing in the TetraTypes database takes its function stacks and intertype relations from these files, never from an AI model's memory.
+The Model A and Model L reference data behind [TetraTypes](https://tetratypes.org.uk), an independent socionics site. Every typing in the TetraTypes database takes its function stacks and intertype relations from these files, never from an AI model's memory.
 
 The data uses letter codes and classical socionics names throughout.
 
@@ -17,7 +17,7 @@ The data uses letter codes and classical socionics names throughout.
 ## Tests
 
 ```
-node test/structure.test.js
+npm test
 ```
 
 The tests check the data against Model A itself, not against another table:
@@ -32,7 +32,7 @@ The function stacks, all 256 relations and the Reinin dichotomies match Spencer 
 
 ## Model L
 
-Kimani White's Model L data will be added in a separate folder, credited to Kimani White and Aleesha Lowry.
+The `model-l` folder records Kimani White and Aleesha Lowry's Model L: sixteen sub-elements, sixteen positions, every type's layout and all 256 relations, derived from the Model A data and tested against their published examples. See [model-l/README.md](model-l/README.md).
 
 ## Licence
 

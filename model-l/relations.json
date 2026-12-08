@@ -1,0 +1,1079 @@
+{
+  "note": "matrix[A][B]: the position in A's layout that holds B's base, and Kimani White's name for that relation.",
+  "names": {
+    "A1": "Identical",
+    "A2": "Tandem",
+    "D3": "Dual",
+    "D4": "Covalent",
+    "D1": "Diametric",
+    "D2": "Countervalent",
+    "A3": "Inverse",
+    "A4": "Homologous",
+    "B1": "Conferring",
+    "B2": "Collaborating",
+    "C3": "Catalyzing",
+    "C4": "Galvanizing",
+    "C1": "Moderating",
+    "C2": "Rectifying",
+    "B3": "Compensatory",
+    "B4": "Augmenting"
+  },
+  "matrix": {
+    "ILE": {
+      "ILE": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "SEI": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "ESE": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "LII": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "EIE": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "LSI": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "SLE": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "IEI": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "SEE": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "ILI": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "LIE": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "ESI": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "LSE": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "EII": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "IEE": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "SLI": {
+        "position": "B3",
+        "relation": "Compensatory"
+      }
+    },
+    "SEI": {
+      "ILE": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "SEI": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "ESE": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "LII": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "EIE": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "LSI": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "SLE": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "IEI": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "SEE": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "ILI": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "LIE": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "ESI": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "LSE": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "EII": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "IEE": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "SLI": {
+        "position": "C1",
+        "relation": "Moderating"
+      }
+    },
+    "ESE": {
+      "ILE": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "SEI": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "ESE": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "LII": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "EIE": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "LSI": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "SLE": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "IEI": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "SEE": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "ILI": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "LIE": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "ESI": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "LSE": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "EII": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "IEE": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "SLI": {
+        "position": "C2",
+        "relation": "Rectifying"
+      }
+    },
+    "LII": {
+      "ILE": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "SEI": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "ESE": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "LII": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "EIE": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "LSI": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "SLE": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "IEI": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "SEE": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "ILI": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "LIE": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "ESI": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "LSE": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "EII": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "IEE": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "SLI": {
+        "position": "B4",
+        "relation": "Augmenting"
+      }
+    },
+    "EIE": {
+      "ILE": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "SEI": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "ESE": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "LII": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "EIE": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "LSI": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "SLE": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "IEI": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "SEE": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "ILI": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "LIE": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "ESI": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "LSE": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "EII": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "IEE": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "SLI": {
+        "position": "D2",
+        "relation": "Countervalent"
+      }
+    },
+    "LSI": {
+      "ILE": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "SEI": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "ESE": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "LII": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "EIE": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "LSI": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "SLE": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "IEI": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "SEE": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "ILI": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "LIE": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "ESI": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "LSE": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "EII": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "IEE": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "SLI": {
+        "position": "A4",
+        "relation": "Homologous"
+      }
+    },
+    "SLE": {
+      "ILE": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "SEI": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "ESE": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "LII": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "EIE": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "LSI": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "SLE": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "IEI": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "SEE": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "ILI": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "LIE": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "ESI": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "LSE": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "EII": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "IEE": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "SLI": {
+        "position": "A3",
+        "relation": "Inverse"
+      }
+    },
+    "IEI": {
+      "ILE": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "SEI": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "ESE": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "LII": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "EIE": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "LSI": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "SLE": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "IEI": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "SEE": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "ILI": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "LIE": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "ESI": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "LSE": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "EII": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "IEE": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "SLI": {
+        "position": "D1",
+        "relation": "Diametric"
+      }
+    },
+    "SEE": {
+      "ILE": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "SEI": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "ESE": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "LII": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "EIE": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "LSI": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "SLE": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "IEI": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "SEE": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "ILI": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "LIE": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "ESI": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "LSE": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "EII": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "IEE": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "SLI": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      }
+    },
+    "ILI": {
+      "ILE": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "SEI": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "ESE": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "LII": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "EIE": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "LSI": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "SLE": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "IEI": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "SEE": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "ILI": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "LIE": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "ESI": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "LSE": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "EII": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "IEE": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "SLI": {
+        "position": "B1",
+        "relation": "Conferring"
+      }
+    },
+    "LIE": {
+      "ILE": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "SEI": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "ESE": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "LII": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "EIE": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "LSI": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "SLE": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "IEI": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "SEE": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "ILI": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "LIE": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "ESI": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "LSE": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "EII": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "IEE": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "SLI": {
+        "position": "B2",
+        "relation": "Collaborating"
+      }
+    },
+    "ESI": {
+      "ILE": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "SEI": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "ESE": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "LII": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "EIE": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "LSI": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "SLE": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "IEI": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "SEE": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "ILI": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "LIE": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "ESI": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "LSE": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "EII": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "IEE": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "SLI": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      }
+    },
+    "LSE": {
+      "ILE": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "SEI": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "ESE": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "LII": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "EIE": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "LSI": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "SLE": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "IEI": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "SEE": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "ILI": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "LIE": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "ESI": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "LSE": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "EII": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "IEE": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "SLI": {
+        "position": "A2",
+        "relation": "Tandem"
+      }
+    },
+    "EII": {
+      "ILE": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "SEI": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "ESE": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "LII": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "EIE": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "LSI": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "SLE": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "IEI": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "SEE": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "ILI": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "LIE": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "ESI": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "LSE": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "EII": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "IEE": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "SLI": {
+        "position": "D4",
+        "relation": "Covalent"
+      }
+    },
+    "IEE": {
+      "ILE": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "SEI": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "ESE": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "LII": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "EIE": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "LSI": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "SLE": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "IEI": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "SEE": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "ILI": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "LIE": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "ESI": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "LSE": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "EII": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "IEE": {
+        "position": "A1",
+        "relation": "Identical"
+      },
+      "SLI": {
+        "position": "D3",
+        "relation": "Dual"
+      }
+    },
+    "SLI": {
+      "ILE": {
+        "position": "B3",
+        "relation": "Compensatory"
+      },
+      "SEI": {
+        "position": "C1",
+        "relation": "Moderating"
+      },
+      "ESE": {
+        "position": "C2",
+        "relation": "Rectifying"
+      },
+      "LII": {
+        "position": "B4",
+        "relation": "Augmenting"
+      },
+      "EIE": {
+        "position": "D2",
+        "relation": "Countervalent"
+      },
+      "LSI": {
+        "position": "A4",
+        "relation": "Homologous"
+      },
+      "SLE": {
+        "position": "A3",
+        "relation": "Inverse"
+      },
+      "IEI": {
+        "position": "D1",
+        "relation": "Diametric"
+      },
+      "SEE": {
+        "position": "C3",
+        "relation": "Catalyzing"
+      },
+      "ILI": {
+        "position": "B1",
+        "relation": "Conferring"
+      },
+      "LIE": {
+        "position": "B2",
+        "relation": "Collaborating"
+      },
+      "ESI": {
+        "position": "C4",
+        "relation": "Galvanizing"
+      },
+      "LSE": {
+        "position": "A2",
+        "relation": "Tandem"
+      },
+      "EII": {
+        "position": "D4",
+        "relation": "Covalent"
+      },
+      "IEE": {
+        "position": "D3",
+        "relation": "Dual"
+      },
+      "SLI": {
+        "position": "A1",
+        "relation": "Identical"
+      }
+    }
+  }
+}

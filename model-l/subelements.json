@@ -1,0 +1,130 @@
+{
+  "Si(T.)": {
+    "code": "Si(T.)",
+    "element": "Si",
+    "elementName": "Sensation",
+    "name": "Observation",
+    "capacity": "Body",
+    "homeType": "SLI"
+  },
+  "Si(F.)": {
+    "code": "Si(F.)",
+    "element": "Si",
+    "elementName": "Sensation",
+    "name": "Stimulation",
+    "capacity": "Aura",
+    "homeType": "SEI"
+  },
+  "Se(F.)": {
+    "code": "Se(F.)",
+    "element": "Se",
+    "elementName": "Drive",
+    "name": "Impetus",
+    "capacity": "Aura",
+    "homeType": "SEE"
+  },
+  "Se(T.)": {
+    "code": "Se(T.)",
+    "element": "Se",
+    "elementName": "Drive",
+    "name": "Actuation",
+    "capacity": "Body",
+    "homeType": "SLE"
+  },
+  "Ni(F.)": {
+    "code": "Ni(F.)",
+    "element": "Ni",
+    "elementName": "Insight",
+    "name": "Reverie",
+    "capacity": "Spirit",
+    "homeType": "IEI"
+  },
+  "Ni(T.)": {
+    "code": "Ni(T.)",
+    "element": "Ni",
+    "elementName": "Insight",
+    "name": "Apprehension",
+    "capacity": "Mind",
+    "homeType": "ILI"
+  },
+  "Ne(T.)": {
+    "code": "Ne(T.)",
+    "element": "Ne",
+    "elementName": "Imagination",
+    "name": "Ideation",
+    "capacity": "Mind",
+    "homeType": "ILE"
+  },
+  "Ne(F.)": {
+    "code": "Ne(F.)",
+    "element": "Ne",
+    "elementName": "Imagination",
+    "name": "Inspiration",
+    "capacity": "Spirit",
+    "homeType": "IEE"
+  },
+  "Ti(S.)": {
+    "code": "Ti(S.)",
+    "element": "Ti",
+    "elementName": "Structure",
+    "name": "Habitus",
+    "capacity": "Body",
+    "homeType": "LSI"
+  },
+  "Ti(N.)": {
+    "code": "Ti(N.)",
+    "element": "Ti",
+    "elementName": "Structure",
+    "name": "Intellect",
+    "capacity": "Mind",
+    "homeType": "LII"
+  },
+  "Te(N.)": {
+    "code": "Te(N.)",
+    "element": "Te",
+    "elementName": "Application",
+    "name": "Reason",
+    "capacity": "Mind",
+    "homeType": "LIE"
+  },
+  "Te(S.)": {
+    "code": "Te(S.)",
+    "element": "Te",
+    "elementName": "Application",
+    "name": "Praxis",
+    "capacity": "Body",
+    "homeType": "LSE"
+  },
+  "Fi(N.)": {
+    "code": "Fi(N.)",
+    "element": "Fi",
+    "elementName": "Character",
+    "name": "Soul",
+    "capacity": "Spirit",
+    "homeType": "EII"
+  },
+  "Fi(S.)": {
+    "code": "Fi(S.)",
+    "element": "Fi",
+    "elementName": "Character",
+    "name": "Animus",
+    "capacity": "Aura",
+    "homeType": "ESI"
+  },
+  "Fe(S.)": {
+    "code": "Fe(S.)",
+    "element": "Fe",
+    "elementName": "Emotion",
+    "name": "Affect",
+    "capacity": "Aura",
+    "homeType": "ESE"
+  },
+  "Fe(N.)": {
+    "code": "Fe(N.)",
+    "element": "Fe",
+    "elementName": "Emotion",
+    "name": "Sentiment",
+    "capacity": "Spirit",
+    "homeType": "EIE"
+  }
+}
