@@ -44,7 +44,7 @@ Use the demonstrative chart for this: `DM-A1` for strength, and `DM-A6` (valued,
 - **Strength.** It equals Model A's dimensionality for one half of each function, and Model L's for all sixteen.
 - **Priority.** On Model A's own eight, Tencer, AG-16 and Model L all give the same numbers. On the other eight, AG-16 and Model L swap threes and twos. The whole difference is one point, which AG-16 gives to Bold functions and Model L gives to Pertinent positions. Bold and Pertinent coincide in Model A's eight.
 
-Jared's view is that AG-16 keeps to Tencer's priority and Augustinavičiūtė's relations, and that Model L breaks from both. That is his reading, and the files do not take a side.
+AG-16 keeps Augustinavičiūtė's relations and Tencer's bold rule for all sixteen functions. Model L keeps neither in blocks B and C: its relations there change places for rational types, and its last point for priority follows pertinence. Which is the better way to extend Model A is still open.
 
 ## Tests
 

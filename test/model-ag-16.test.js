@@ -72,4 +72,14 @@ for (const [t, { functions }] of Object.entries(T)) for (const [r, code] of Obje
   const pertinent = ['Salient', 'Germane'].includes(L.interest);
   ok(M(r) - bold === L.priority - pertinent, `${t} ${r}: equal once that point is set aside`);
 }
+// Model L's blocks A and D hold the same Model A relation for every type. In B and C, rational and irrational types swap.
+const seat = {};
+for (const t of Object.keys(LT)) for (const [p, code] of Object.entries(LT[t].layout)) {
+  const { relation, role = '' } = MA[t][subs[code].homeType];
+  ((seat[p] ??= {})[A[t].dichotomies['irrational-rational']] ??= new Set()).add(`${relation} ${role}`);
+}
+for (const [p, { Rational: j, Irrational: i }] of Object.entries(seat)) {
+  ok(j.size === 1 && i.size === 1, `${p}: one relation for each rationality`);
+  ok(([...j][0] === [...i][0]) === 'AD'.includes(p[0]), `${p}: relation is fixed in A and D, and swaps in B and C`);
+}
 console.log(`All ${checks} Model AG-16 checks passed.`);
