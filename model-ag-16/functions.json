@@ -1,0 +1,98 @@
+{
+  "Identity": {
+    "name": "Identity",
+    "relation": "Identity",
+    "leadPosition": 1,
+    "partnerPosition": 2
+  },
+  "Kindred": {
+    "name": "Kindred",
+    "relation": "Kindred",
+    "leadPosition": 1,
+    "partnerPosition": 4
+  },
+  "Mirror": {
+    "name": "Mirror",
+    "relation": "Mirror",
+    "leadPosition": 2,
+    "partnerPosition": 1
+  },
+  "Supervisee": {
+    "name": "Supervisee",
+    "relation": "Supervision",
+    "leadPosition": 2,
+    "partnerPosition": 3
+  },
+  "Super-Ego": {
+    "name": "Super-Ego",
+    "relation": "Super-ego",
+    "leadPosition": 3,
+    "partnerPosition": 4
+  },
+  "Cooperation": {
+    "name": "Cooperation",
+    "relation": "Business",
+    "leadPosition": 3,
+    "partnerPosition": 2
+  },
+  "Conflictor": {
+    "name": "Conflictor",
+    "relation": "Conflict",
+    "leadPosition": 4,
+    "partnerPosition": 3
+  },
+  "Supervisor": {
+    "name": "Supervisor",
+    "relation": "Supervision",
+    "leadPosition": 4,
+    "partnerPosition": 1
+  },
+  "Dual": {
+    "name": "Dual",
+    "relation": "Duality",
+    "leadPosition": 5,
+    "partnerPosition": 6
+  },
+  "Semi-Dual": {
+    "name": "Semi-Dual",
+    "relation": "Semi-duality",
+    "leadPosition": 5,
+    "partnerPosition": 8
+  },
+  "Activity": {
+    "name": "Activity",
+    "relation": "Activation",
+    "leadPosition": 6,
+    "partnerPosition": 5
+  },
+  "Beneficiary": {
+    "name": "Beneficiary",
+    "relation": "Benefit",
+    "leadPosition": 6,
+    "partnerPosition": 7
+  },
+  "Extinguishment": {
+    "name": "Extinguishment",
+    "relation": "Extinguishment",
+    "leadPosition": 7,
+    "partnerPosition": 8
+  },
+  "Illusionary": {
+    "name": "Illusionary",
+    "relation": "Illusionary",
+    "leadPosition": 7,
+    "partnerPosition": 6
+  },
+  "Quasi-Identical": {
+    "name": "Quasi-Identical",
+    "relation": "Quasi-identity",
+    "leadPosition": 8,
+    "partnerPosition": 7
+  },
+  "Benefactor": {
+    "name": "Benefactor",
+    "relation": "Benefit",
+    "leadPosition": 8,
+    "partnerPosition": 5
+  }
+}

@@ -1,6 +1,6 @@
 # tetratypes-core
 
-The Model A and Model L reference data behind [TetraTypes](https://tetratypes.org.uk), an independent socionics site. Every typing in the TetraTypes database takes its function stacks and intertype relations from these files, never from an AI model's memory.
+The Model A, Model L and Model AG-16 reference data behind [TetraTypes](https://tetratypes.org.uk), an independent socionics site. Every typing in the TetraTypes database takes its function stacks and intertype relations from these files, never from an AI model's memory.
 
 The data uses letter codes and classical socionics names throughout.
 
@@ -33,6 +33,10 @@ The function stacks, all 256 relations and the Reinin dichotomies match Spencer 
 ## Model L
 
 The `model-l` folder records Kimani White and Aleesha Lowry's Model L: sixteen sub-elements, sixteen positions, every type's layout and all 256 relations, derived from the Model A data and tested against their published examples. See [model-l/README.md](model-l/README.md).
+
+## Model AG-16
+
+The `model-ag-16` folder records Jared Vaughan's Model AG-16, with his permission: sixteen functions named after the relations between types, his scoring rules, all 1,024 scores and every type's layout, tested against his own chart and compared with Model A and Model L. See [model-ag-16/README.md](model-ag-16/README.md).
 
 ## Licence
 

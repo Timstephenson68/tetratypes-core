@@ -1,0 +1,610 @@
+[
+  {
+    "id": "LR-A1",
+    "table": "Leading and Role",
+    "half": "Model A-16",
+    "rule": "leading-role",
+    "onePoint": "Accepting",
+    "twoPoints": "Conscious"
+  },
+  {
+    "id": "LR-A2",
+    "table": "Leading and Role",
+    "half": "Model A-16",
+    "rule": "leading-role",
+    "onePoint": "Accepting",
+    "twoPoints": "Bold"
+  },
+  {
+    "id": "LR-A3",
+    "table": "Leading and Role",
+    "half": "Model A-16",
+    "rule": "leading-role",
+    "onePoint": "Accepting",
+    "twoPoints": "Unconscious"
+  },
+  {
+    "id": "LR-A4",
+    "table": "Leading and Role",
+    "half": "Model A-16",
+    "rule": "leading-role",
+    "onePoint": "Accepting",
+    "twoPoints": "Cautious"
+  },
+  {
+    "id": "LR-A5",
+    "table": "Leading and Role",
+    "half": "Model A-16",
+    "rule": "leading-role",
+    "onePoint": "Producing",
+    "twoPoints": "Unconscious"
+  },
+  {
+    "id": "LR-A6",
+    "table": "Leading and Role",
+    "half": "Model A-16",
+    "rule": "leading-role",
+    "onePoint": "Producing",
+    "twoPoints": "Bold"
+  },
+  {
+    "id": "LR-A7",
+    "table": "Leading and Role",
+    "half": "Model A-16",
+    "rule": "leading-role",
+    "onePoint": "Producing",
+    "twoPoints": "Conscious"
+  },
+  {
+    "id": "LR-A8",
+    "table": "Leading and Role",
+    "half": "Model A-16",
+    "rule": "leading-role",
+    "onePoint": "Producing",
+    "twoPoints": "Cautious"
+  },
+  {
+    "id": "LR-G1",
+    "table": "Leading and Role",
+    "half": "Model G-16",
+    "rule": "leading-role",
+    "onePoint": "Accepting",
+    "twoPoints": "Conscious"
+  },
+  {
+    "id": "LR-G2",
+    "table": "Leading and Role",
+    "half": "Model G-16",
+    "rule": "leading-role",
+    "onePoint": "Accepting",
+    "twoPoints": "Bold"
+  },
+  {
+    "id": "LR-G3",
+    "table": "Leading and Role",
+    "half": "Model G-16",
+    "rule": "leading-role",
+    "onePoint": "Accepting",
+    "twoPoints": "Unconscious"
+  },
+  {
+    "id": "LR-G4",
+    "table": "Leading and Role",
+    "half": "Model G-16",
+    "rule": "leading-role",
+    "onePoint": "Accepting",
+    "twoPoints": "Cautious"
+  },
+  {
+    "id": "LR-G5",
+    "table": "Leading and Role",
+    "half": "Model G-16",
+    "rule": "leading-role",
+    "onePoint": "Producing",
+    "twoPoints": "Unconscious"
+  },
+  {
+    "id": "LR-G6",
+    "table": "Leading and Role",
+    "half": "Model G-16",
+    "rule": "leading-role",
+    "onePoint": "Producing",
+    "twoPoints": "Bold"
+  },
+  {
+    "id": "LR-G7",
+    "table": "Leading and Role",
+    "half": "Model G-16",
+    "rule": "leading-role",
+    "onePoint": "Producing",
+    "twoPoints": "Conscious"
+  },
+  {
+    "id": "LR-G8",
+    "table": "Leading and Role",
+    "half": "Model G-16",
+    "rule": "leading-role",
+    "onePoint": "Producing",
+    "twoPoints": "Cautious"
+  },
+  {
+    "id": "SO-A1",
+    "table": "Suggestive and Observing",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Observing",
+    "base": "Accepting",
+    "set": "Strong",
+    "mode": "information"
+  },
+  {
+    "id": "SO-A2",
+    "table": "Suggestive and Observing",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Observing",
+    "base": "Accepting",
+    "set": "Inert",
+    "mode": "information"
+  },
+  {
+    "id": "SO-A3",
+    "table": "Suggestive and Observing",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Observing",
+    "base": "Accepting",
+    "set": "Strong",
+    "mode": "energy"
+  },
+  {
+    "id": "SO-A4",
+    "table": "Suggestive and Observing",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Observing",
+    "base": "Accepting",
+    "set": "Inert",
+    "mode": "energy"
+  },
+  {
+    "id": "SO-A5",
+    "table": "Suggestive and Observing",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Suggestive",
+    "base": "Accepting",
+    "set": "Valued",
+    "mode": "information"
+  },
+  {
+    "id": "SO-A6",
+    "table": "Suggestive and Observing",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Suggestive",
+    "base": "Accepting",
+    "set": "Evaluative",
+    "mode": "information"
+  },
+  {
+    "id": "SO-A7",
+    "table": "Suggestive and Observing",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Suggestive",
+    "base": "Accepting",
+    "set": "Valued",
+    "mode": "energy"
+  },
+  {
+    "id": "SO-A8",
+    "table": "Suggestive and Observing",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Suggestive",
+    "base": "Accepting",
+    "set": "Evaluative",
+    "mode": "energy"
+  },
+  {
+    "id": "SO-G1",
+    "table": "Suggestive and Observing",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Observing",
+    "base": "Accepting",
+    "set": "Tensioned",
+    "mode": "information"
+  },
+  {
+    "id": "SO-G2",
+    "table": "Suggestive and Observing",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Observing",
+    "base": "Accepting",
+    "set": "Excitable",
+    "mode": "information"
+  },
+  {
+    "id": "SO-G3",
+    "table": "Suggestive and Observing",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Observing",
+    "base": "Accepting",
+    "set": "Tensioned",
+    "mode": "energy"
+  },
+  {
+    "id": "SO-G4",
+    "table": "Suggestive and Observing",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Observing",
+    "base": "Accepting",
+    "set": "Excitable",
+    "mode": "energy"
+  },
+  {
+    "id": "SO-G5",
+    "table": "Suggestive and Observing",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Suggestive",
+    "base": "Accepting",
+    "set": "Energetic",
+    "mode": "information"
+  },
+  {
+    "id": "SO-G6",
+    "table": "Suggestive and Observing",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Suggestive",
+    "base": "Accepting",
+    "set": "Impressionable",
+    "mode": "information"
+  },
+  {
+    "id": "SO-G7",
+    "table": "Suggestive and Observing",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Suggestive",
+    "base": "Accepting",
+    "set": "Energetic",
+    "mode": "energy"
+  },
+  {
+    "id": "SO-G8",
+    "table": "Suggestive and Observing",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Suggestive",
+    "base": "Accepting",
+    "set": "Impressionable",
+    "mode": "energy"
+  },
+  {
+    "id": "CV-A1",
+    "table": "Creative and Vulnerable",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Creative",
+    "base": "Conscious",
+    "set": "Strong",
+    "mode": "information"
+  },
+  {
+    "id": "CV-A2",
+    "table": "Creative and Vulnerable",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Vulnerable",
+    "base": "Conscious",
+    "set": "Inert",
+    "mode": "information"
+  },
+  {
+    "id": "CV-A3",
+    "table": "Creative and Vulnerable",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Creative",
+    "base": "Conscious",
+    "set": "Strong",
+    "mode": "energy"
+  },
+  {
+    "id": "CV-A4",
+    "table": "Creative and Vulnerable",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Vulnerable",
+    "base": "Conscious",
+    "set": "Inert",
+    "mode": "energy"
+  },
+  {
+    "id": "CV-A5",
+    "table": "Creative and Vulnerable",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Creative",
+    "base": "Conscious",
+    "set": "Valued",
+    "mode": "information"
+  },
+  {
+    "id": "CV-A6",
+    "table": "Creative and Vulnerable",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Vulnerable",
+    "base": "Conscious",
+    "set": "Evaluative",
+    "mode": "information"
+  },
+  {
+    "id": "CV-A7",
+    "table": "Creative and Vulnerable",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Creative",
+    "base": "Conscious",
+    "set": "Valued",
+    "mode": "energy"
+  },
+  {
+    "id": "CV-A8",
+    "table": "Creative and Vulnerable",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Vulnerable",
+    "base": "Conscious",
+    "set": "Evaluative",
+    "mode": "energy"
+  },
+  {
+    "id": "CV-G1",
+    "table": "Creative and Vulnerable",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Creative",
+    "base": "Conscious",
+    "set": "Energetic",
+    "mode": "information"
+  },
+  {
+    "id": "CV-G2",
+    "table": "Creative and Vulnerable",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Vulnerable",
+    "base": "Conscious",
+    "set": "Impressionable",
+    "mode": "information"
+  },
+  {
+    "id": "CV-G3",
+    "table": "Creative and Vulnerable",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Creative",
+    "base": "Conscious",
+    "set": "Energetic",
+    "mode": "energy"
+  },
+  {
+    "id": "CV-G4",
+    "table": "Creative and Vulnerable",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Vulnerable",
+    "base": "Conscious",
+    "set": "Impressionable",
+    "mode": "energy"
+  },
+  {
+    "id": "CV-G5",
+    "table": "Creative and Vulnerable",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Creative",
+    "base": "Conscious",
+    "set": "Excitable",
+    "mode": "information"
+  },
+  {
+    "id": "CV-G6",
+    "table": "Creative and Vulnerable",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Vulnerable",
+    "base": "Conscious",
+    "set": "Tensioned",
+    "mode": "information"
+  },
+  {
+    "id": "CV-G7",
+    "table": "Creative and Vulnerable",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Creative",
+    "base": "Conscious",
+    "set": "Excitable",
+    "mode": "energy"
+  },
+  {
+    "id": "CV-G8",
+    "table": "Creative and Vulnerable",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Vulnerable",
+    "base": "Conscious",
+    "set": "Tensioned",
+    "mode": "energy"
+  },
+  {
+    "id": "DM-A1",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Demonstrative",
+    "base": "Bold",
+    "set": "Strong",
+    "mode": "information"
+  },
+  {
+    "id": "DM-A2",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Mobilising",
+    "base": "Bold",
+    "set": "Inert",
+    "mode": "information"
+  },
+  {
+    "id": "DM-A3",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Demonstrative",
+    "base": "Bold",
+    "set": "Strong",
+    "mode": "energy"
+  },
+  {
+    "id": "DM-A4",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Mobilising",
+    "base": "Bold",
+    "set": "Inert",
+    "mode": "energy"
+  },
+  {
+    "id": "DM-A5",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Demonstrative",
+    "base": "Bold",
+    "set": "Evaluative",
+    "mode": "information"
+  },
+  {
+    "id": "DM-A6",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Mobilising",
+    "base": "Bold",
+    "set": "Valued",
+    "mode": "information"
+  },
+  {
+    "id": "DM-A7",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Demonstrative",
+    "base": "Bold",
+    "set": "Evaluative",
+    "mode": "energy"
+  },
+  {
+    "id": "DM-A8",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model A-16",
+    "rule": "partnered",
+    "measure": "Mobilising",
+    "base": "Bold",
+    "set": "Valued",
+    "mode": "energy"
+  },
+  {
+    "id": "DM-G1",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Demonstrative",
+    "base": "Bold",
+    "set": "Energetic",
+    "mode": "information"
+  },
+  {
+    "id": "DM-G2",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Mobilising",
+    "base": "Bold",
+    "set": "Impressionable",
+    "mode": "information"
+  },
+  {
+    "id": "DM-G3",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Demonstrative",
+    "base": "Bold",
+    "set": "Energetic",
+    "mode": "energy"
+  },
+  {
+    "id": "DM-G4",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Mobilising",
+    "base": "Bold",
+    "set": "Impressionable",
+    "mode": "energy"
+  },
+  {
+    "id": "DM-G5",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Demonstrative",
+    "base": "Bold",
+    "set": "Tensioned",
+    "mode": "information"
+  },
+  {
+    "id": "DM-G6",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Mobilising",
+    "base": "Bold",
+    "set": "Excitable",
+    "mode": "information"
+  },
+  {
+    "id": "DM-G7",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Demonstrative",
+    "base": "Bold",
+    "set": "Tensioned",
+    "mode": "energy"
+  },
+  {
+    "id": "DM-G8",
+    "table": "Demonstrative and Mobilising",
+    "half": "Model G-16",
+    "rule": "partnered",
+    "measure": "Mobilising",
+    "base": "Bold",
+    "set": "Excitable",
+    "mode": "energy"
+  }
+]

@@ -1,0 +1,338 @@
+{
+  "ILE": {
+    "code": "ILE",
+    "functions": {
+      "Identity": "Ne(T.)",
+      "Kindred": "Ne(F.)",
+      "Mirror": "Ti(N.)",
+      "Supervisee": "Ti(S.)",
+      "Super-Ego": "Se(F.)",
+      "Cooperation": "Se(T.)",
+      "Conflictor": "Fi(S.)",
+      "Supervisor": "Fi(N.)",
+      "Dual": "Si(F.)",
+      "Semi-Dual": "Si(T.)",
+      "Activity": "Fe(S.)",
+      "Beneficiary": "Fe(N.)",
+      "Extinguishment": "Ni(T.)",
+      "Illusionary": "Ni(F.)",
+      "Quasi-Identical": "Te(N.)",
+      "Benefactor": "Te(S.)"
+    }
+  },
+  "SEI": {
+    "code": "SEI",
+    "functions": {
+      "Identity": "Si(F.)",
+      "Kindred": "Si(T.)",
+      "Mirror": "Fe(S.)",
+      "Supervisee": "Fe(N.)",
+      "Super-Ego": "Ni(T.)",
+      "Cooperation": "Ni(F.)",
+      "Conflictor": "Te(N.)",
+      "Supervisor": "Te(S.)",
+      "Dual": "Ne(T.)",
+      "Semi-Dual": "Ne(F.)",
+      "Activity": "Ti(N.)",
+      "Beneficiary": "Ti(S.)",
+      "Extinguishment": "Se(F.)",
+      "Illusionary": "Se(T.)",
+      "Quasi-Identical": "Fi(S.)",
+      "Benefactor": "Fi(N.)"
+    }
+  },
+  "ESE": {
+    "code": "ESE",
+    "functions": {
+      "Identity": "Fe(S.)",
+      "Kindred": "Fe(N.)",
+      "Mirror": "Si(F.)",
+      "Supervisee": "Si(T.)",
+      "Super-Ego": "Te(N.)",
+      "Cooperation": "Te(S.)",
+      "Conflictor": "Ni(T.)",
+      "Supervisor": "Ni(F.)",
+      "Dual": "Ti(N.)",
+      "Semi-Dual": "Ti(S.)",
+      "Activity": "Ne(T.)",
+      "Beneficiary": "Ne(F.)",
+      "Extinguishment": "Fi(S.)",
+      "Illusionary": "Fi(N.)",
+      "Quasi-Identical": "Se(F.)",
+      "Benefactor": "Se(T.)"
+    }
+  },
+  "LII": {
+    "code": "LII",
+    "functions": {
+      "Identity": "Ti(N.)",
+      "Kindred": "Ti(S.)",
+      "Mirror": "Ne(T.)",
+      "Supervisee": "Ne(F.)",
+      "Super-Ego": "Fi(S.)",
+      "Cooperation": "Fi(N.)",
+      "Conflictor": "Se(F.)",
+      "Supervisor": "Se(T.)",
+      "Dual": "Fe(S.)",
+      "Semi-Dual": "Fe(N.)",
+      "Activity": "Si(F.)",
+      "Beneficiary": "Si(T.)",
+      "Extinguishment": "Te(N.)",
+      "Illusionary": "Te(S.)",
+      "Quasi-Identical": "Ni(T.)",
+      "Benefactor": "Ni(F.)"
+    }
+  },
+  "EIE": {
+    "code": "EIE",
+    "functions": {
+      "Identity": "Fe(N.)",
+      "Kindred": "Fe(S.)",
+      "Mirror": "Ni(F.)",
+      "Supervisee": "Ni(T.)",
+      "Super-Ego": "Te(S.)",
+      "Cooperation": "Te(N.)",
+      "Conflictor": "Si(T.)",
+      "Supervisor": "Si(F.)",
+      "Dual": "Ti(S.)",
+      "Semi-Dual": "Ti(N.)",
+      "Activity": "Se(T.)",
+      "Beneficiary": "Se(F.)",
+      "Extinguishment": "Fi(N.)",
+      "Illusionary": "Fi(S.)",
+      "Quasi-Identical": "Ne(F.)",
+      "Benefactor": "Ne(T.)"
+    }
+  },
+  "LSI": {
+    "code": "LSI",
+    "functions": {
+      "Identity": "Ti(S.)",
+      "Kindred": "Ti(N.)",
+      "Mirror": "Se(T.)",
+      "Supervisee": "Se(F.)",
+      "Super-Ego": "Fi(N.)",
+      "Cooperation": "Fi(S.)",
+      "Conflictor": "Ne(F.)",
+      "Supervisor": "Ne(T.)",
+      "Dual": "Fe(N.)",
+      "Semi-Dual": "Fe(S.)",
+      "Activity": "Ni(F.)",
+      "Beneficiary": "Ni(T.)",
+      "Extinguishment": "Te(S.)",
+      "Illusionary": "Te(N.)",
+      "Quasi-Identical": "Si(T.)",
+      "Benefactor": "Si(F.)"
+    }
+  },
+  "SLE": {
+    "code": "SLE",
+    "functions": {
+      "Identity": "Se(T.)",
+      "Kindred": "Se(F.)",
+      "Mirror": "Ti(S.)",
+      "Supervisee": "Ti(N.)",
+      "Super-Ego": "Ne(F.)",
+      "Cooperation": "Ne(T.)",
+      "Conflictor": "Fi(N.)",
+      "Supervisor": "Fi(S.)",
+      "Dual": "Ni(F.)",
+      "Semi-Dual": "Ni(T.)",
+      "Activity": "Fe(N.)",
+      "Beneficiary": "Fe(S.)",
+      "Extinguishment": "Si(T.)",
+      "Illusionary": "Si(F.)",
+      "Quasi-Identical": "Te(S.)",
+      "Benefactor": "Te(N.)"
+    }
+  },
+  "IEI": {
+    "code": "IEI",
+    "functions": {
+      "Identity": "Ni(F.)",
+      "Kindred": "Ni(T.)",
+      "Mirror": "Fe(N.)",
+      "Supervisee": "Fe(S.)",
+      "Super-Ego": "Si(T.)",
+      "Cooperation": "Si(F.)",
+      "Conflictor": "Te(S.)",
+      "Supervisor": "Te(N.)",
+      "Dual": "Se(T.)",
+      "Semi-Dual": "Se(F.)",
+      "Activity": "Ti(S.)",
+      "Beneficiary": "Ti(N.)",
+      "Extinguishment": "Ne(F.)",
+      "Illusionary": "Ne(T.)",
+      "Quasi-Identical": "Fi(N.)",
+      "Benefactor": "Fi(S.)"
+    }
+  },
+  "SEE": {
+    "code": "SEE",
+    "functions": {
+      "Identity": "Se(F.)",
+      "Kindred": "Se(T.)",
+      "Mirror": "Fi(S.)",
+      "Supervisee": "Fi(N.)",
+      "Super-Ego": "Ne(T.)",
+      "Cooperation": "Ne(F.)",
+      "Conflictor": "Ti(N.)",
+      "Supervisor": "Ti(S.)",
+      "Dual": "Ni(T.)",
+      "Semi-Dual": "Ni(F.)",
+      "Activity": "Te(N.)",
+      "Beneficiary": "Te(S.)",
+      "Extinguishment": "Si(F.)",
+      "Illusionary": "Si(T.)",
+      "Quasi-Identical": "Fe(S.)",
+      "Benefactor": "Fe(N.)"
+    }
+  },
+  "ILI": {
+    "code": "ILI",
+    "functions": {
+      "Identity": "Ni(T.)",
+      "Kindred": "Ni(F.)",
+      "Mirror": "Te(N.)",
+      "Supervisee": "Te(S.)",
+      "Super-Ego": "Si(F.)",
+      "Cooperation": "Si(T.)",
+      "Conflictor": "Fe(S.)",
+      "Supervisor": "Fe(N.)",
+      "Dual": "Se(F.)",
+      "Semi-Dual": "Se(T.)",
+      "Activity": "Fi(S.)",
+      "Beneficiary": "Fi(N.)",
+      "Extinguishment": "Ne(T.)",
+      "Illusionary": "Ne(F.)",
+      "Quasi-Identical": "Ti(N.)",
+      "Benefactor": "Ti(S.)"
+    }
+  },
+  "LIE": {
+    "code": "LIE",
+    "functions": {
+      "Identity": "Te(N.)",
+      "Kindred": "Te(S.)",
+      "Mirror": "Ni(T.)",
+      "Supervisee": "Ni(F.)",
+      "Super-Ego": "Fe(S.)",
+      "Cooperation": "Fe(N.)",
+      "Conflictor": "Si(F.)",
+      "Supervisor": "Si(T.)",
+      "Dual": "Fi(S.)",
+      "Semi-Dual": "Fi(N.)",
+      "Activity": "Se(F.)",
+      "Beneficiary": "Se(T.)",
+      "Extinguishment": "Ti(N.)",
+      "Illusionary": "Ti(S.)",
+      "Quasi-Identical": "Ne(T.)",
+      "Benefactor": "Ne(F.)"
+    }
+  },
+  "ESI": {
+    "code": "ESI",
+    "functions": {
+      "Identity": "Fi(S.)",
+      "Kindred": "Fi(N.)",
+      "Mirror": "Se(F.)",
+      "Supervisee": "Se(T.)",
+      "Super-Ego": "Ti(N.)",
+      "Cooperation": "Ti(S.)",
+      "Conflictor": "Ne(T.)",
+      "Supervisor": "Ne(F.)",
+      "Dual": "Te(N.)",
+      "Semi-Dual": "Te(S.)",
+      "Activity": "Ni(T.)",
+      "Beneficiary": "Ni(F.)",
+      "Extinguishment": "Fe(S.)",
+      "Illusionary": "Fe(N.)",
+      "Quasi-Identical": "Si(F.)",
+      "Benefactor": "Si(T.)"
+    }
+  },
+  "LSE": {
+    "code": "LSE",
+    "functions": {
+      "Identity": "Te(S.)",
+      "Kindred": "Te(N.)",
+      "Mirror": "Si(T.)",
+      "Supervisee": "Si(F.)",
+      "Super-Ego": "Fe(N.)",
+      "Cooperation": "Fe(S.)",
+      "Conflictor": "Ni(F.)",
+      "Supervisor": "Ni(T.)",
+      "Dual": "Fi(N.)",
+      "Semi-Dual": "Fi(S.)",
+      "Activity": "Ne(F.)",
+      "Beneficiary": "Ne(T.)",
+      "Extinguishment": "Ti(S.)",
+      "Illusionary": "Ti(N.)",
+      "Quasi-Identical": "Se(T.)",
+      "Benefactor": "Se(F.)"
+    }
+  },
+  "EII": {
+    "code": "EII",
+    "functions": {
+      "Identity": "Fi(N.)",
+      "Kindred": "Fi(S.)",
+      "Mirror": "Ne(F.)",
+      "Supervisee": "Ne(T.)",
+      "Super-Ego": "Ti(S.)",
+      "Cooperation": "Ti(N.)",
+      "Conflictor": "Se(T.)",
+      "Supervisor": "Se(F.)",
+      "Dual": "Te(S.)",
+      "Semi-Dual": "Te(N.)",
+      "Activity": "Si(T.)",
+      "Beneficiary": "Si(F.)",
+      "Extinguishment": "Fe(N.)",
+      "Illusionary": "Fe(S.)",
+      "Quasi-Identical": "Ni(F.)",
+      "Benefactor": "Ni(T.)"
+    }
+  },
+  "IEE": {
+    "code": "IEE",
+    "functions": {
+      "Identity": "Ne(F.)",
+      "Kindred": "Ne(T.)",
+      "Mirror": "Fi(N.)",
+      "Supervisee": "Fi(S.)",
+      "Super-Ego": "Se(T.)",
+      "Cooperation": "Se(F.)",
+      "Conflictor": "Ti(S.)",
+      "Supervisor": "Ti(N.)",
+      "Dual": "Si(T.)",
+      "Semi-Dual": "Si(F.)",
+      "Activity": "Te(S.)",
+      "Beneficiary": "Te(N.)",
+      "Extinguishment": "Ni(F.)",
+      "Illusionary": "Ni(T.)",
+      "Quasi-Identical": "Fe(N.)",
+      "Benefactor": "Fe(S.)"
+    }
+  },
+  "SLI": {
+    "code": "SLI",
+    "functions": {
+      "Identity": "Si(T.)",
+      "Kindred": "Si(F.)",
+      "Mirror": "Te(S.)",
+      "Supervisee": "Te(N.)",
+      "Super-Ego": "Ni(F.)",
+      "Cooperation": "Ni(T.)",
+      "Conflictor": "Fe(N.)",
+      "Supervisor": "Fe(S.)",
+      "Dual": "Ne(F.)",
+      "Semi-Dual": "Ne(T.)",
+      "Activity": "Fi(N.)",
+      "Beneficiary": "Fi(S.)",
+      "Extinguishment": "Se(T.)",
+      "Illusionary": "Se(F.)",
+      "Quasi-Identical": "Ti(S.)",
+      "Benefactor": "Ti(N.)"
+    }
+  }
+}
